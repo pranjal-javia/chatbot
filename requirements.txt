@@ -8,3 +8,8 @@ fastapi
 uvicorn
 sse_starlette
 pydantic
+ipykernel
+bs4
+pypdf
+chromadb
+faiss-cpu

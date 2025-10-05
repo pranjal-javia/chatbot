@@ -1,0 +1,1 @@
+This is speech.txt file for reading text data which is used for implmenting RAG.
